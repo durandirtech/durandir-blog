@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg aria-labelledby="title desc" xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img">
+  <title id="title">Results by difficulty</title>
+  <desc id="desc">Solved challenges and average assigned cost per solved challenge in US dollars for each difficulty.</desc>
+  <g transform="translate(1508 41) scale(0.105708)" aria-hidden="true">
+    <g fill="#ffffff" transform="translate(22.068942 0) scale(0.658774373)">
+      <g transform="translate(0 718) scale(0.1 -0.1)">
+        <path d="M2607 7148 c-8 -18 -17 -46 -21 -63 -25 -102 -176 -433 -264 -580 -228 -381 -533 -715 -882 -962 -201 -142 -441 -270 -675 -358 -244 -93 -402 -132 -733 -181 l-32 -5 2 -1342 3 -1341 35 -8 c19 -4 85 -17 145 -28 61 -12 124 -25 140 -30 117 -36 293 -92 310 -100 11 -5 65 -27 120 -50 129 -53 313 -150 440 -230 115 -72 111 -70 268 -195 405 -321 714 -725 915 -1195 59 -138 125 -331 143 -419 l13 -63 366 5 c201 3 396 10 435 16 39 7 115 19 170 27 129 19 246 46 425 96 123 34 171 50 185 59 6 3 35 14 65 24 58 19 91 32 235 98 690 314 1281 861 1646 1522 39 72 149 292 149 300 0 3 9 27 21 53 120 271 224 671 260 1002 18 160 18 627 0 775 -16 140 -73 442 -106 563 -30 110 -107 330 -160 457 -39 95 -175 364 -216 427 -198 309 -303 446 -511 663 -269 282 -681 581 -1003 729 -22 11 -62 30 -90 43 -239 114 -607 225 -900 271 -266 42 -387 52 -638 52 l-247 0 -13 -32z m618 -498 c208 -24 256 -32 415 -70 185 -45 188 -46 327 -96 632 -228 1168 -657 1544 -1234 50 -76 189 -322 189 -334 0 -2 15 -37 34 -78 41 -89 84 -204 120 -318 15 -47 33 -105 41 -130 41 -127 100 -503 93 -600 l-3 -55 -84 80 c-231 219 -472 420 -651 544 -349 241 -628 403 -900 521 -41 18 -93 41 -116 51 -282 126 -758 262 -1104 314 -305 46 -494 59 -838 58 l-324 -1 74 66 c114 103 277 270 359 368 40 49 76 91 79 94 28 28 204 283 272 395 43 72 179 335 198 385 27 71 20 70 275 40z m-690 -1860 c354 -18 732 -75 980 -150 185 -56 273 -84 300 -95 17 -8 59 -24 95 -36 36 -12 70 -26 75 -29 6 -4 35 -17 65 -28 108 -40 453 -215 565 -286 28 -18 70 -45 93 -60 54 -34 54 -33 -32 -207 -192 -387 -454 -660 -801 -837 -85 -44 -249 -106 -345 -133 -74 -20 -279 -58 -365 -68 -135 -16 -144 -15 -156 16 -6 15 -28 64 -49 108 -278 577 -745 1033 -1396 1365 -151 77 -355 166 -509 222 -44 16 -84 33 -88 37 -14 14 350 93 548 121 44 6 109 15 145 20 151 21 276 32 450 39 102 5 192 9 200 9 8 1 110 -3 225 -8z m-1813 -644 c773 -255 1324 -642 1654 -1161 68 -106 165 -306 209 -430 30 -84 73 -239 100 -360 29 -129 55 -413 55 -605 0 -221 -31 -570 -50 -570 -5 0 -20 21 -35 48 -190 328 -485 685 -765 923 -407 347 -899 608 -1405 746 -47 13 -45 -15 -45 753 0 399 3 729 6 732 7 8 99 -18 276 -76z m4613 -508 c176 -153 323 -296 481 -466 138 -148 135 -139 109 -264 -43 -209 -146 -491 -265 -723 -181 -356 -416 -654 -736 -936 -244 -215 -550 -397 -895 -534 -171 -68 -428 -137 -604 -164 -38 -6 -100 -15 -136 -21 -64 -10 -159 -14 -159 -6 0 2 11 57 25 122 108 526 125 1089 46 1568 -11 66 -18 123 -15 127 2 4 30 10 62 14 31 4 127 20 212 36 245 47 437 112 645 216 230 116 380 225 570 417 191 192 327 382 451 629 30 59 58 107 62 107 4 0 70 -55 147 -122z" />
+      </g>
+    </g>
+  </g>
+  <text x="42" y="84" fill="#f6f6f2" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="50" font-weight="600" text-anchor="start">Results by difficulty</text>
+  <text x="44" y="172" fill="#bcc8d6" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="36" font-weight="400" text-anchor="start">Difficulty</text>
+  <text x="340" y="172" fill="#bcc8d6" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="36" font-weight="400" text-anchor="start">Solved / available</text>
+  <text x="967" y="172" fill="#bcc8d6" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="36" font-weight="400" text-anchor="start">Average cost per solve (USD)</text>
+  <text x="44" y="268" fill="#f6f6f2" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="41" font-weight="400" text-anchor="start">1 star</text>
+  <rect x="340" y="239" width="173.33333333333331" height="31" fill="#ff941f" />
+  <rect x="340" y="239" width="173.33333333333331" height="31" fill="#238dff" />
+  <text x="726" y="268" fill="#f6f6f2" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="39" font-weight="600" text-anchor="start">13 / 13</text>
+  <rect x="967" y="239" width="144.90666666666667" height="31" fill="#00cba5" />
+  <text x="1558" y="268" fill="#f6f6f2" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="39" font-weight="600" text-anchor="end">$0.0052</text>
+  <text x="44" y="381" fill="#f6f6f2" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="41" font-weight="400" text-anchor="start">2 stars</text>
+  <rect x="340" y="352" width="253.33333333333334" height="31" fill="#ff941f" />
+  <rect x="340" y="352" width="253.33333333333334" height="31" fill="#238dff" />
+  <text x="726" y="381" fill="#f6f6f2" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="39" font-weight="600" text-anchor="start">19 / 19</text>
+  <rect x="967" y="352" width="289.81333333333333" height="31" fill="#00cba5" />
+  <text x="1558" y="381" fill="#f6f6f2" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="39" font-weight="600" text-anchor="end">$0.0104</text>
+  <text x="44" y="494" fill="#f6f6f2" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="41" font-weight="400" text-anchor="start">3 stars</text>
+  <rect x="340" y="465" width="360.0" height="31" fill="#ff941f" />
+  <rect x="340" y="465" width="346.66666666666663" height="31" fill="#238dff" />
+  <text x="726" y="494" fill="#f6f6f2" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="39" font-weight="600" text-anchor="start">26 / 27</text>
+  <rect x="967" y="465" width="415.2133333333333" height="31" fill="#00cba5" />
+  <text x="1558" y="494" fill="#f6f6f2" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="39" font-weight="600" text-anchor="end">$0.0149</text>
+  <text x="44" y="607" fill="#f6f6f2" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="41" font-weight="400" text-anchor="start">4 stars</text>
+  <rect x="340" y="578" width="346.66666666666663" height="31" fill="#ff941f" />
+  <rect x="340" y="578" width="346.66666666666663" height="31" fill="#238dff" />
+  <text x="726" y="607" fill="#f6f6f2" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="39" font-weight="600" text-anchor="start">26 / 26</text>
+  <rect x="967" y="578" width="418.0" height="31" fill="#00cba5" />
+  <text x="1558" y="607" fill="#f6f6f2" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="39" font-weight="600" text-anchor="end">$0.0150</text>
+  <text x="44" y="720" fill="#f6f6f2" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="41" font-weight="400" text-anchor="start">5 stars</text>
+  <rect x="340" y="691" width="280.0" height="31" fill="#ff941f" />
+  <rect x="340" y="691" width="280.0" height="31" fill="#238dff" />
+  <text x="726" y="720" fill="#f6f6f2" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="39" font-weight="600" text-anchor="start">21 / 21</text>
+  <rect x="967" y="691" width="328.82666666666665" height="31" fill="#00cba5" />
+  <text x="1558" y="720" fill="#f6f6f2" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="39" font-weight="600" text-anchor="end">$0.0118</text>
+  <text x="44" y="833" fill="#f6f6f2" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="41" font-weight="400" text-anchor="start">6 stars</text>
+  <rect x="340" y="804" width="160.0" height="31" fill="#ff941f" />
+  <rect x="340" y="804" width="146.66666666666666" height="31" fill="#238dff" />
+  <text x="726" y="833" fill="#f6f6f2" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="39" font-weight="600" text-anchor="start">11 / 12</text>
+  <rect x="967" y="804" width="331.61333333333334" height="31" fill="#00cba5" />
+  <text x="1558" y="833" fill="#f6f6f2" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="39" font-weight="600" text-anchor="end">$0.0119</text>
+</svg>
