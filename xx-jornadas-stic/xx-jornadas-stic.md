@@ -6,7 +6,7 @@ focus_keyword: jornadas stic ccn
 secondary_keywords: [xx jornadas stic, centro criptológico nacional, autonomous ai agent, post-quantum cryptography]
 category: Events
 tags: [durandir agent, events, ccn, jornadas stic]
-cover: covers/durandir-agent-xx-jornadas-stic.gif
+cover: cover/cover.gif
 status: draft
 ---
 

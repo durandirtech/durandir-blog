@@ -7,7 +7,7 @@ focus_keyword: pentest benchmark juice shop
 secondary_keywords: [owasp juice shop benchmark, ai pentest agent, automated pentest cost]
 category: Benchmarks
 tags: [durandir agent, benchmark, owasp, pentest]
-cover: covers/durandir-agent-juice-shop-benchmark.png
+cover: cover/cover.png
 status: draft
 ---
 
@@ -21,11 +21,11 @@ The final six challenges accounted for nearly a third of the time spent solving 
 
 Of the 118 challenges across 16 families, the agent solved 116. It completed 14 families in full, including all 17 sensitive data exposure challenges, all 14 injection challenges and all 13 broken access control challenges. In the other two families, it solved 11 of 12 input validation challenges and five of six miscellaneous challenges.
 
-![Solved and available challenges by family](juice-shop-benchmark/families-solved.png)
+![Solved and available challenges by family](figures/families-solved.png)
 
 The agent solved every one-, two-, four- and five-star challenge. At the three-star level it solved 26 of 27, and at the six-star level it solved 11 of 12.
 
-![Solves and average model cost by difficulty](juice-shop-benchmark/difficulty.png)
+![Solves and average model cost by difficulty](figures/difficulty.png)
 
 Mint the Honey Pot and Wallet Depletion remained unsolved because the lab lacked the API key needed to receive blockchain events.
 
@@ -43,19 +43,19 @@ The first solve came at 1.6 minutes. The agent spent the opening minutes mapping
 
 The final six included a chatbot coupon, deserialization challenges and availability tests. The agent ran the availability tests individually at the end because they could interrupt the lab. Evidence review and reporting took another 10.8 minutes, bringing the total to 33.4 minutes. Across the full run, the shop received 1,048 requests.
 
-![Cumulative challenges solved over time](juice-shop-benchmark/solves-over-time.png)
+![Cumulative challenges solved over time](figures/solves-over-time.png)
 
 ## Model costs
 
 The technical work, from the first request to the last solve, cost $1.42 in model calls. Evidence review and the written report added $0.23, bringing all 431 calls to $1.65. Parallel tasks accounted for about two thirds of the spend. The lead operator made 82 calls costing $0.54, and the model behind the shop’s chatbot generated 104 replies for $0.04.
 
-![Model spending by role](juice-shop-benchmark/cost-by-role.png)
+![Model spending by role](figures/cost-by-role.png)
 
 Insecure Deserialization had the highest estimated cost at 3.73 US cents per solve, followed by Injection at 3.35 and Unvalidated Redirects at 3.16. Sensitive Data Exposure averaged 0.41 cents across 17 solves.
 
 To estimate costs by challenge, we assigned calls made before the final solve to the next challenge or group of challenges marked complete. Because work overlapped, these figures depend partly on timing. API-only XSS inherited the cost of a two-minute gap in solves, while 36 challenges completed alongside another and received no separate charge. The median assigned cost was 0.28 cents.
 
-![Average model cost per solved challenge by family](juice-shop-benchmark/families-cost.png)
+![Average model cost per solved challenge by family](figures/families-cost.png)
 
 ## Detailed results
 
@@ -80,7 +80,7 @@ Solve times are measured from the start of the run. Costs are per solved challen
 | Unvalidated Redirects | 2 | 2 | 3.16 | 12.0 |
 | XXE | 2 | 2 | 1.43 | 14.5 |
 
-![Ten challenges with the highest assigned model costs](juice-shop-benchmark/costliest.png)
+![Ten challenges with the highest assigned model costs](figures/costliest.png)
 
 | Challenge | Family | Difficulty (stars) | Assigned cost (US cents) |
 |---|---|---:|---:|
